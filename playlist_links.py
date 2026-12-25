@@ -1,3 +1,4 @@
+#!/usr/bin/venv python3
 import csv
 import re
 import os
